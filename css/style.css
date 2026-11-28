@@ -785,4 +785,26 @@ body {
         font-size: 23px;
     }
 }
+ 
+
+/* DOWNLOAD CV BUTTON */
+
+.hero-buttons .btn-main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.hero-buttons .btn-main:last-child {
+    background: linear-gradient(90deg, #6335c9, #a855f7);
+    border: none;
+    box-shadow: 0 0 20px rgba(168,85,247,0.25);
+}
+
+.hero-buttons .btn-main:last-child:hover {
+    background: linear-gradient(90deg, #8248e8, #bd70ff);
+    box-shadow: 0 0 30px rgba(168,85,247,0.4);
+}
 
